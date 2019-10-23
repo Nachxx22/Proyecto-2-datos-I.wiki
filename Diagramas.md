@@ -1,0 +1,1 @@
+![](https://github.com/Njdream/Proyecto-2-datos-I/blob/Nacho.Ordenamientos/Untitled%20Diagram.png)
