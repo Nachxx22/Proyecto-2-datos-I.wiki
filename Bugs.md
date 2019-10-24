@@ -1,0 +1,1 @@
+Todo los bus encontrados se pueden encontrar en --  con su respectiva explicación y solución ya si se tuvo que cambiar código o cambiar una variable para poder arreglar el bug encontrado
