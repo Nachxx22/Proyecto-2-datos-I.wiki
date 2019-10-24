@@ -3,3 +3,5 @@
 
 * para un mejor entendimiento del ordenamiento bubbleort esta este gif
 ![](https://upload.wikimedia.org/wikipedia/commons/0/06/Bubble-sort.gif)
+
+* En el caso de usar listas enlazadas el final del ciclo donde se ordena y se reciben cuantos cambios hubo, sera que el nodo.siguiente sea null, de esta manera no entrara al ciclo que se encarga de los swaps para que no tire el error del Null.Point que significa que uno de los datos es null y no se puede operar
