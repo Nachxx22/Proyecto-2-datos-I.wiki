@@ -14,4 +14,7 @@
 * Se encargará de manejar y leer todos los archivos de tipo .PDF
 
 **LISTA**
-* Esta se encarga de [ordenar](https://github.com/Njdream/Proyecto-2-datos-I/wiki/Ordenamientos) todos los archivos según lo pida el usuario, ya sea por fecha,tamaño o por los nombres de archivo, esto lo hace a través de [Lista enlazada](https://github.com/Njdream/Proyecto-2-datos-I/wiki/Lista-enlazada)
+* Esta se encarga de [ordenar](https://github.com/Njdream/Proyecto-2-datos-I/wiki/Ordenamientos) todos los archivos según lo pida el usuario, ya sea por fecha,tamaño o por los nombres de archivo, esto lo hace a través de [Lista enlazada](https://github.com/Njdream/Proyecto-2-datos-I/wiki/Lista-enlazada)]
+
+**Node**
+* Este algoritmo permite la creación de nodos y en enlace entre ellos para formar listas enlazadas
