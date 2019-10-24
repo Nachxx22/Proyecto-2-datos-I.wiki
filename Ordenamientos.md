@@ -1,5 +1,5 @@
 Los ordenamientos que utilizamos fueron:
-* Bubblesort: Para ordenar los archivos según la fecha de creación.
+* [Bubblesort](https://github.com/Njdream/Proyecto-2-datos-I/wiki/Bubble-sort): Para ordenar los archivos según la fecha de creación.
 * [Quicksort](https://github.com/Njdream/Proyecto-2-datos-I/wiki/Quicksort): Para ordenar los archivos según el nombre, alfabéticamente según la primer letra.
 * [Radixsort](https://github.com/Njdream/Proyecto-2-datos-I/wiki/Radixsort): Para ordenar los archivos según el peso de los archivos
 
