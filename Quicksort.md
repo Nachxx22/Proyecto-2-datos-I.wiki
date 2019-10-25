@@ -1,1 +1,3 @@
-s
+**Quicksort** se utiliza para ordenar los archivos de forma alfabéticamente, este ordenamiento es el más rápido debido a que parte la lista en dos para que se vaya ordenando, primero agarra el nodo que este en la mitad de la lista para que sea el pivote, el lado anterior al pivote se ordenara desde el primer nodo hasta el pivote y la parte después del pivote se ordenara iniciando en el pivote hasta el final de la lista
+* El final de la lista se determina cuando el nodo.siguiente sea null
+* Para no entrar al ciclo cuando la lista ordenada se retorna un valor booleando como true ya que el while es change!=true
