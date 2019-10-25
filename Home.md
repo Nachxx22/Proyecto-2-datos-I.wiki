@@ -9,4 +9,4 @@ En la wiki se encontrara información sobre:
 1. [User stories / Features](https://github.com/Njdream/Proyecto-2-datos-I/wiki/User-stories-Features)
 
 **Información del proyecto**
-* El proyecto esta hecho en Java utilizando la librerías de SWING para hacer la parte gráfica de la aplicación
+* El proyecto esta hecho en Java utilizando las librerías de SWING para hacer la parte gráfica de la aplicación
